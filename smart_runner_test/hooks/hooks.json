@@ -1,0 +1,16 @@
+{
+    "description": "Reminds to run tests before committing",
+    "hooks":{
+        "PreTooluse":[
+            {
+                "hooks":[
+                    {
+                        "type":"command",
+                        "command":"python3 ${smart_test_runner}/hooks/pre_commit_test.py"
+                    }
+                ],
+                "matcher":"Bash"
+            }
+        ]
+    }
+}

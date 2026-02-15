@@ -1,0 +1,9 @@
+{
+    "name":"smart_test_runner",
+    "version":"1.0.0",
+    "description":"Intelligently analyzes code changes to run only relevant tests, with AI-powered fix suggestions for failures",
+    "author":{
+        "name":"Venkateshwar Shavi",
+        "email":"vshavi060@gmail.com"
+    }
+}
